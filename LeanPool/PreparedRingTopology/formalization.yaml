@@ -123,7 +123,7 @@ automation:
     - method: "manual"
       tool_setup: "Joe Bolle: research direction, model design, selection, review, responsible author and submitter"
     - method: "agent"
-    tool_setup: "Kai (AI): most Lean proofs, formalization, audit, and pool port"
+      tool_setup: "Kai (AI): most Lean proofs, formalization, audit, and pool port"
   notes: >-
     AI provenance, not mix. Greg D. Partin C19 action credited distinctly,
     not a coauthor. Challenge and Submission are generated restatements,
